@@ -9,7 +9,7 @@
 class Dots < Formula
   desc "Keep machines in the state a mise configuration declares"
   homepage "https://github.com/EzraCerpac/dots"
-  version "0.5.2"
+  version "0.6.0"
   license "MIT"
 
   # The configuration sync needs Git 2.43 or newer, which macOS does not ship.
@@ -19,23 +19,23 @@ class Dots < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/EzraCerpac/dots/releases/download/v0.5.2/dots-0.5.2-darwin-arm64.tar.gz"
-      sha256 "c333c1756f62ec1c443b2bdf5641fb9630400dd3a92c9afe8a02aaea2a97ba77" # darwin-arm64
+      url "https://github.com/EzraCerpac/dots/releases/download/v0.6.0/dots-0.6.0-darwin-arm64.tar.gz"
+      sha256 "05e1f835c14b1900c4c3ef866ba80b7e12a7fbe635e3f2a3fb47e80117cc9a8b" # darwin-arm64
     end
     on_intel do
-      url "https://github.com/EzraCerpac/dots/releases/download/v0.5.2/dots-0.5.2-darwin-amd64.tar.gz"
-      sha256 "ea9a873877634267f001b67d100e81c077f7457f20a4a9b67b1f6f810add31b0" # darwin-amd64
+      url "https://github.com/EzraCerpac/dots/releases/download/v0.6.0/dots-0.6.0-darwin-amd64.tar.gz"
+      sha256 "af3d241993df71ce82850df781155e3e9aaa706b53c3ec96c318297c9d933394" # darwin-amd64
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/EzraCerpac/dots/releases/download/v0.5.2/dots-0.5.2-linux-arm64.tar.gz"
-      sha256 "589cee255a57a55594b1ae6581c921473022f510c44e0a82d3c64feb28fabfd5" # linux-arm64
+      url "https://github.com/EzraCerpac/dots/releases/download/v0.6.0/dots-0.6.0-linux-arm64.tar.gz"
+      sha256 "199c10e27bdbd430b5918a7dd08ecf3864401f087f9f4b532928d3b5f879c6cc" # linux-arm64
     end
     on_intel do
-      url "https://github.com/EzraCerpac/dots/releases/download/v0.5.2/dots-0.5.2-linux-amd64.tar.gz"
-      sha256 "1b69abf34b85240826590aa725c2a74a5715daa522401ed6bb60851cfaae32ae" # linux-amd64
+      url "https://github.com/EzraCerpac/dots/releases/download/v0.6.0/dots-0.6.0-linux-amd64.tar.gz"
+      sha256 "ab4c846887708abe51be203f6beb1d6e5b5c140b752d88fba430ba89d980e67b" # linux-amd64
     end
   end
 
